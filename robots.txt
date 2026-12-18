@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://minikiteapps.com/sitemap.xml
+Sitemap: https://minikiteapps.com/rightdeck/sitemap.xml

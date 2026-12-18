@@ -1,0 +1,46 @@
+:root {
+  /* 强调色跟公司图标一样是青绿；--accent 用在文字上，所以比图标的颜色深一些，保证在白底上看得清 */
+  --accent: #0b7f7d; --ink: #0f2224; --muted: #5a6b6c; --line: #dfeeeb; --bg: #ffffff; --soft: #effbf8; --card: #ffffff;
+  --shadow: 0 1px 2px rgba(10, 90, 85, .05), 0 10px 30px rgba(10, 90, 85, .08);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e8f5f3; --muted: #9bb3b0; --line: #1c3331; --bg: #0a1615; --soft: #0e2422; --card: #11201f; --accent: #62e2cf;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px rgba(0, 0, 0, .35); }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased;
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Segoe UI", sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 700; font-size: 18px; letter-spacing: -.01em; }
+.brand img { border-radius: 50%; }
+.lang { font-size: 15px; color: var(--muted); }
+.hero { background: linear-gradient(180deg, var(--soft), var(--bg)); text-align: center; padding: 72px 0 56px; }
+.hero img { border-radius: 50%; box-shadow: var(--shadow); }
+h1 { font-size: 42px; line-height: 1.2; letter-spacing: -.02em; margin: 30px 0 14px; text-wrap: balance; }
+.lead { color: var(--muted); font-size: 19px; max-width: 30em; margin: 0 auto; text-wrap: balance; }
+section { padding: 24px 0 72px; }
+h2 { font-size: 14px; font-weight: 600; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; margin: 0 0 16px; }
+.app { display: flex; align-items: center; gap: 20px; padding: 22px; background: var(--card); border: 1px solid var(--line);
+  border-radius: 20px; box-shadow: var(--shadow); color: var(--ink); transition: transform .15s ease, border-color .15s ease; }
+.app:hover { transform: translateY(-2px); border-color: var(--accent); }
+.app img { flex: none; }
+.app .body { flex: 1; min-width: 0; }
+.app h3 { font-size: 21px; margin: 0; letter-spacing: -.01em; }
+.app .tag { font-weight: 600; margin: 2px 0 6px; }
+.app p { margin: 0; color: var(--muted); font-size: 15.5px; }
+.app .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 12px; font-size: 14px; }
+.pill { background: var(--soft); color: var(--accent); border-radius: 999px; padding: 3px 12px; font-weight: 600; }
+.go { color: var(--accent); font-weight: 600; }
+.next { color: var(--muted); margin: 22px 2px 0; font-size: 15.5px; }
+footer { border-top: 1px solid var(--line); padding: 28px 0 44px; color: var(--muted); font-size: 14px; }
+footer p { margin: 0 0 8px; }
+footer .fine { font-size: 12.5px; }
+@media (max-width: 600px) {
+  .hero { padding: 48px 0 40px; } h1 { font-size: 32px; } .lead { font-size: 17px; }
+  .app { align-items: flex-start; gap: 16px; padding: 18px; } .app > img { width: 60px; height: 60px; }
+}
+@media (prefers-reduced-motion: reduce) { .app { transition: none; } .app:hover { transform: none; } }
