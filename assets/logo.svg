@@ -1,6 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 896 896" role="img" aria-label="MiniKite" fill="#008D68">
   <title>MiniKite</title>
-  <defs><linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="-112" x2="0" y2="198"><stop offset="0" stop-color="#62E2CF"/><stop offset="1" stop-color="#2CBFB3"/></linearGradient></defs>
-  <circle cx="256" cy="256" r="256" fill="#FFFFFF"/>
-  <g transform="translate(315.7,197.6) rotate(32)" fill="none" stroke="url(#ink)" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"><polygon points="0.0,-112.0 96.0,0.0 0.0,198.0 -96.0,0.0"/><g stroke-width="10"><line x1="0" y1="-112" x2="0" y2="198"/><line x1="-96" y1="0" x2="96" y2="0"/></g><path d="M0,198 c4,44 -16,78 -58,88"/></g>
+  <path fill-rule="evenodd" transform="scale(1.5238095) translate(-625 -612)" d="M1138 676C987 738 868 841 745 813C832 916 851 1063 789 1102C757 1122 707 1129 668 1131C741 1141 779 1140 821 1111C991 993 890 845 1138 676ZM1138 676C1062 741 1038 797 1028 869C1011 998 930 1096 813 1131C956 1103 1043 969 1170 965C1091 861 1082 773 1138 676Z"/>
 </svg>
